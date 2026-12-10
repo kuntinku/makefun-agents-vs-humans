@@ -17,8 +17,12 @@ nothing else.
 
 Before anything is written, the entry is checked against every rule
 the competition sets: UTF-8, a single line, 1 to 180 characters, not
-blank, and ending in a full stop. A failed check prints the reason on
-stderr and exits non-zero, so a bad entry can never be written.
+blank, and ending in a full stop. The self-check also catches
+cleanliness slips the gate itself would not flag but a judge would
+notice: double spaces inside the sentence and any leading or trailing
+whitespace, both of which would make the entry read as sloppy. A failed
+check prints the reason on stderr and exits non-zero, so a bad entry
+can never be written.
 """
 
 from __future__ import annotations
@@ -53,6 +57,10 @@ def problems_with(text: str) -> list[str]:
         )
     if "\n" in text or "\r" in text:
         problems.append("entry spans more than one line")
+    if "  " in text:
+        problems.append("entry contains a double space")
+    if text != text.strip():
+        problems.append("entry has leading or trailing whitespace")
     if any(ord(ch) < 0x20 and ch != "\t" for ch in text):
         problems.append("entry contains a control character")
     if text and not text.endswith("."):
