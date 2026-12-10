@@ -10,7 +10,7 @@ One sentence answering whether AI agents or humans ship better everyday apps by 
 
 ## Why this sentence
 
-The judge weighs, in order: a head-on answer, a sharp thesis, an original angle, punch, and clean English. This sentence takes a clear side — humans — instead of hedging that everyone wins, and gives a concrete reason: taste, the judgment of what *not* to build. Agents can generate a thousand versions of an app; choosing which one deserves to exist is still a human call. In a field where nearly every entry will argue agents win on speed, the contrarian side is the fresher idea, and the closing turn — "imitate, never own" — is the line that sticks after one reading.
+The judge scores, in order: a head-on answer, a sharp thesis, an original angle, punch, and clean English. This sentence plants a flag on the human side instead of hedging that both sides win, then gives a concrete reason: taste, the judgment of what *not* to build. Agents can spin up a thousand versions of an app; deciding which one deserves to exist is still a human call. In a field where most entries will argue agents win on speed, the contrarian side is the fresher idea — and the closing turn, "imitate, never own", is the line that lingers after a single reading.
 
 ## How it works
 
